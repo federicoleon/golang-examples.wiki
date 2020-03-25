@@ -1,6 +1,6 @@
 # How to pass an slice to an SQL IN query
 
-Since you know, at the moment of writing this (25-03-2020) the [SQL driver](https://github.com/go-sql-driver/mysql) is [not handling IN queries](https://github.com/go-sql-driver/mysql/issues/176) in a native way so we still need to handle this by ourselves.
+Since you know, at the moment of writing this (22-03-2020) the [SQL driver](https://github.com/go-sql-driver/mysql) is [not handling IN queries](https://github.com/go-sql-driver/mysql/issues/176) in a native way so we still need to handle this by ourselves.
 
 You can find a lot of different libraries and repos that, once you import them, they fix these types of issues by providing a cleaner interface but I'd strongly suggest to avoid importing 3rd party libraries as much as possible since they make your code more complex and, ultimately, you're depending on someone else's implementations to fix a simple issue. As Robert Pike says, "[a little copying is better than a little dependency](https://www.youtube.com/watch?v=PAAkCSZUG1c)"
 
