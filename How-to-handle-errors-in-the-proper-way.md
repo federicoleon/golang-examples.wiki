@@ -1,4 +1,4 @@
-Hi there! Based on a question sent by Frank, I'm trying to show you how based on the logic you provide you change the interface and the way users are going to interact against your code. So, let's take a look!
+Hi there! Based on a question sent by Frank, I'm trying to show you how, based on the logic you provide, you change your public interface and the way users are going to interact against your code. So, let's take a look!
 
 # The requirement
 
