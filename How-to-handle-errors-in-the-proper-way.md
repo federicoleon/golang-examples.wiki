@@ -6,7 +6,7 @@ We have a requirement where we need to get a user from a given database so we ha
 
 ```go
 func GetUser(id int64) (*User, error) {
-	connection, err := getDB()
+	connection, err := getDbConnection()
 	if err != nil {
 		return nil, errors.New("database error")
 	}
